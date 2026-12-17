@@ -67,7 +67,7 @@ The project examines:
 
 ## Full Report
 
-[View the Full Project Report (PDF)](./Project-01-Report.pdf)
+[View the Full Project Report (PDF)](./Project-01.pdf)
 
 ## Tools
 

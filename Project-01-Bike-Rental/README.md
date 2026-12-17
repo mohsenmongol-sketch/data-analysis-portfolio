@@ -31,11 +31,11 @@ The analysis combines daily and hourly data to examine customer behavior across 
 
 ### Annual Growth
 
-![Annual Growth](./images/fig01_annual_growth.png)
+![Annual Growth](./images/Casual_vs._Registered.png)
 
 ### Casual vs. Registered Relationship
 
-![Casual vs Registered](./images/fig02_casual_vs_registered.png)
+![Casual vs Registered](./images/Mean_Casual_&_Registered_by_Year_and_Month.png)
 
 ### Working Day Pattern
 

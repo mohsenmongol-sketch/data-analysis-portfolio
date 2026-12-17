@@ -31,7 +31,7 @@ The analysis combines daily and hourly data to examine customer behavior across 
 
 ### Annual Growth
 
-![Annual Growth](./images/Casual_vs._Registered.png)
+![Annual Growth](./images/Casual vs. Registered.png)
 
 ### Casual vs. Registered Relationship
 

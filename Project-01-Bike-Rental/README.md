@@ -31,19 +31,19 @@ The analysis combines daily and hourly data to examine customer behavior across 
 
 ### Annual Growth
 
-![Annual Growth](./images/Casual vs. Registered.png)
+![Annual Growth](./images/f1.png)
 
 ### Casual vs. Registered Relationship
 
-![Casual vs Registered](./images/Mean_Casual_&_Registered_by_Year_and_Month.png)
+![Casual vs Registered](./images/f2.png)
 
 ### Working Day Pattern
 
-![Working Day Pattern](./images/fig05_workingday_pattern.png)
+![Working Day Pattern](./images/f3.png)
 
 ### 24-Month Demand Trend
 
-![Monthly Trend](./images/fig13_monthly_trend.png)
+![Monthly Trend](./images/f4.png)
 
 ## Business Insights
 
